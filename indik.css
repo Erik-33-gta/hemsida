@@ -46,3 +46,443 @@ nav ul li a:hover {
 img {
     width: 300px;
 }
+
+/* Anmälningssidan */
+
+.anmalan {
+    text-align: center;
+    padding: 30px;
+}
+
+.anmalan-bild {
+    width: 80%;
+    max-width: 900px;
+    height: auto;
+    border: 5px solid #40372d;
+    margin: 20px auto;
+}
+
+/* Två kolumner */
+
+.anmalan-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.kontaktkort {
+    background-color: #40372d;
+    color: #f3e5c5;
+    padding: 25px;
+}
+
+.kontaktkort h2,
+.kontaktkort h3 {
+    color: #e6d2a3;
+}
+
+.formularkort {
+    background-color: #f3e5c5;
+    padding: 25px;
+    border: 2px solid #40372d;
+}
+
+.formularkort input[type="text"],
+.formularkort input[type="email"],
+.formularkort select,
+.formularkort textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    box-sizing: border-box;
+    background-color: #fffaf0;
+}
+
+.formularkort label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.formularkort input[type="radio"] {
+    width: auto;
+}
+
+.formularkort button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: #40372d;
+    color: #f3e5c5;
+    border: none;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.formularkort button:hover {
+    background-color: #765b39;
+}
+
+/* Mobilanpassning */
+
+@media (max-width: 700px) {
+    .anmalan-container {
+        grid-template-columns: 1fr;
+    }
+
+    .anmalan-bild {
+        width: 100%;
+    }
+}
+
+/* ARKIVERADE FALL */
+
+/* Huvudområdet */
+
+.arkiv {
+    padding: 30px;
+    font-family: Georgia, serif;
+    color: #24211d;
+}
+
+/* Introduktion */
+
+.arkiv-intro {
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+    background-color: #f3e5c5;
+    border: 3px solid #40372d;
+}
+
+.arkiv-intro h2 {
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.arkiv-intro p {
+    line-height: 1.7;
+}
+
+/* Utredningsmetoder */
+
+.metoder {
+    margin: 40px auto;
+    max-width: 1100px;
+    text-align: center;
+}
+
+.metoder h2 {
+    font-size: 27px;
+}
+
+.metod-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.metodkort {
+    background-color: #40372d;
+    color: #f3e5c5;
+    padding: 20px;
+    border: 2px solid #241e18;
+}
+
+.metodkort h3 {
+    color: #e6d2a3;
+}
+
+.metodkort p {
+    line-height: 1.5;
+}
+
+/* Arkivtabellen */
+
+.fallregister {
+    max-width: 1200px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.fallregister h2 {
+    font-size: 30px;
+}
+
+.register-info {
+    margin-bottom: 25px;
+}
+
+/* Gör tabellen bred och tydlig */
+
+.tabell-container {
+    overflow-x: auto;
+}
+
+.arkivtabell {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f3e5c5;
+    border: 2px solid #24211d;
+    text-align: left;
+}
+
+.arkivtabell th,
+.arkivtabell td {
+    border: 1px solid #6b5942;
+    padding: 15px;
+}
+
+/* Tabellens rubriker */
+
+.arkivtabell th {
+    background-color: #24211d;
+    color: #e6d2a3;
+    text-align: center;
+}
+
+/* Varannan rad får mörkare färg */
+
+.arkivtabell tbody tr:nth-child(even) {
+    background-color: #d3bd96;
+}
+
+.arkivtabell tbody tr:nth-child(odd) {
+    background-color: #f3e5c5;
+}
+
+/* Färgkodning av utfall */
+
+.lost {
+    color: #236331;
+}
+
+.avskrivet {
+    color: #8a5700;
+}
+
+.olost {
+    color: #a32121;
+}
+
+/* När man håller musen över en rad */
+
+.arkivtabell tbody tr:hover {
+    background-color: #bba47c;
+}
+
+/* Avslutning */
+
+.arkiv-slut {
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 50px 0 20px;
+    color: #40372d;
+}
+
+/* Mobilanpassning */
+
+@media (max-width: 750px) {
+
+    .metod-container {
+        grid-template-columns: 1fr;
+    }
+
+    .arkiv {
+        padding: 15px;
+    }
+
+    .arkivtabell th,
+    .arkivtabell td {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+}
+
+/* PÅGÅENDE FALL – BEVISTAVLA */
+
+/* Huvudområdet */
+
+.bevistavla {
+    padding: 30px;
+    font-family: Georgia, serif;
+    color: #24211d;
+}
+
+/* Rubrik och introduktion */
+
+.fall-intro {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 35px auto;
+    padding: 25px;
+    background-color: #f3e5c5;
+    border: 3px solid #40372d;
+}
+
+.fall-intro h2 {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+.fall-intro p {
+    line-height: 1.6;
+}
+
+/* Rutnät med två kolumner */
+
+.fall-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Varje fallkort */
+
+.fallkort {
+    background-color: #f3e5c5;
+    border: 4px solid #40372d;
+    padding: 25px;
+    box-shadow: 5px 5px 0px #241e18;
+}
+
+/* Fallnummer och status */
+
+.fall-topp {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid #40372d;
+    padding-bottom: 12px;
+}
+
+.fallnummer {
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+.status {
+    padding: 7px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    border: 2px solid;
+    transform: rotate(-3deg);
+}
+
+.het {
+    color: #a32121;
+    border-color: #a32121;
+}
+
+.pagar {
+    color: #236331;
+    border-color: #236331;
+}
+
+/* Symboler */
+
+.fall-symbol {
+    text-align: center;
+    font-size: 55px;
+    margin: 20px 0;
+    filter: grayscale(100%);
+}
+
+/* Rubriker och text */
+
+.fallkort h2 {
+    text-align: center;
+    font-size: 23px;
+    color: #40372d;
+}
+
+.fallkort h3 {
+    border-bottom: 1px solid #8b7658;
+    padding-bottom: 7px;
+    margin-top: 25px;
+}
+
+.fallkort p {
+    line-height: 1.6;
+}
+
+.plats {
+    font-style: italic;
+}
+
+/* Ledtrådar */
+
+.fallkort ul {
+    padding-left: 25px;
+}
+
+.fallkort li {
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+/* Huvudmisstänkt */
+
+.misstankt {
+    background-color: #40372d;
+    color: #f3e5c5;
+    padding: 15px;
+    margin-top: 25px;
+    border-left: 5px solid #b99a65;
+}
+
+.misstankt p {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.misstankt small {
+    color: #e6d2a3;
+    font-style: italic;
+}
+
+/* Sidans avslutning */
+
+.fall-footer {
+    text-align: center;
+    margin: 50px auto 20px;
+    padding: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #40372d;
+}
+
+.fall-footer p {
+    font-weight: normal;
+    letter-spacing: normal;
+}
+
+/* Mobilanpassning */
+
+@media (max-width: 750px) {
+
+    .fall-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bevistavla {
+        padding: 15px;
+    }
+
+    .fallkort {
+        padding: 15px;
+    }
+
+}

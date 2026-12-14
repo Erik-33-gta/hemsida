@@ -1,7 +1,17 @@
 <!DOCTYPE html>
-<header> 
-    <h1> Detektivbyrån skugga & förstoringsglas</h1>
-    <p> vi löser mysterierna som andra missar!</p>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Anmäla ett fall</title>
+    <link rel="stylesheet" href="indik.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Detektivbyrån skugga & förstoringsglas</h1>
+    <p>vi löser mysterierna som andra missar!</p>
 
     <nav>
         <ul>
@@ -12,3 +22,94 @@
         </ul>
     </nav>
 </header>
+
+<main class="anmalan">
+
+    <h2>Anmäl ett fall</h2>
+
+    <p>Har något mystiskt inträffat?
+    Kontakta oss så undersöker vi saken!</p>
+
+    <img src="anmalan-bild.png"
+         alt="Gammaldags detektivbyrå med utredningsmaterial"
+         class="anmalan-bild">
+
+    <div class="anmalan-container">
+
+        <section class="kontaktkort">
+            <h2>Kontakta byrån</h2>
+
+            <h3>Adress</h3>
+            <p>Skugggränden 13B, Dimköping</p>
+
+            <h3>Hemlig telefonlinje</h3>
+            <p>08-555-NOIR</p>
+
+            <h3>Öppettider</h3>
+            <p>Endast när det regnar eller efter skymning</p>
+
+            <h3>Hemlig knackning</h3>
+            <p>Tre snabba, två långsamma</p>
+        </section>
+
+        <section class="formularkort">
+
+            <h2>Skicka in en anmälan</h2>
+
+            <form>
+
+                <label for="namn">Namn eller kodnamn:</label>
+                <input type="text" id="namn" required>
+
+                <label for="epost">E-postadress:</label>
+                <input type="email" id="epost" required>
+
+                <label for="kategori">Typ av fall:</label>
+                <select id="kategori" required>
+                    <option value="">Välj kategori</option>
+                    <option>Stöld</option>
+                    <option>Bedrägeri</option>
+                    <option>Mystiska händelser</option>
+                    <option>Försvunna personer</option>
+                    <option>Skadegörelse</option>
+                    <option>Annat</option>
+                </select>
+
+                <p><b>Hur allvarligt är fallet?</b></p>
+
+                <label>
+                    <input type="radio" name="allvar" required>
+                    Mindre irritation
+                </label>
+
+                <label>
+                    <input type="radio" name="allvar">
+                    Allvarligt
+                </label>
+
+                <label>
+                    <input type="radio" name="allvar">
+                    Akut kris
+                </label>
+
+                <label for="beskrivning">
+                    Vittnesmål och beskrivning:
+                </label>
+
+                <textarea id="beskrivning" rows="7"
+                placeholder="Berätta vad som har hänt..."
+                required></textarea>
+
+                <button type="submit">
+                    Skicka in till arkivet
+                </button>
+
+            </form>
+        </section>
+
+    </div>
+
+</main>
+
+</body>
+</html>
